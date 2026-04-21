@@ -24,7 +24,7 @@
 #line(length: 100%)
 
 Senior Frontend & Full-Stack Engineer with 4+ years of experience building scalable web and mobile applications using
-TypeScript, React.js, React Native, and Node.js. Proven track record of delivering production systems serving 100K+ users in
+TypeScript, React.js, React Native, and Node.js. Proven track record of delivering scalable, production systems serving 100K+ users in
 high-scale and regulated environments, with end-to-end ownership of AWS infrastructure. Skilled in Test-Driven Development
 (TDD), performance optimization, and robust RESTful API design. Leverage AI-assisted development tools (Claude, Codex,
 Cursor, Gemini) to accelerate development cycles, improve code quality, and enhance engineering productivity.
@@ -35,16 +35,15 @@ Cursor, Gemini) to accelerate development cycles, improve code quality, and enha
 - *Programming Languages:* JavaScript, TypeScript, Python, Java, C++ \
 - *Frontend & Mobile:* React Native, Expo, EAS, React.js, Cytoscape.js, HighCharts.js, Zustand, Redux
 - *Backend & APIs:* Node.js, Express.js, socket.io
-- *Testing:* Jest, jest-expo, React Testing Library, Selenium, TestNG
-- *Databases:*  MySQL, MongoDB \
 - *Cloud & DevOps:* AWS, Docker, Terraform, GitHub Actions, Turborepo \
-- *Integrations:* TrueLayer, Equifax, Experian, Segment, Iterable
+- *Databases:*  MySQL, MongoDB \
+- *Testing:* Jest, jest-expo, React Testing Library, Selenium, TestNG
 
 // ── Experience ──────────────────────────────────────────
 == #upper("Experience")
 #line(length: 100%)
 *OakNorth India* #h(1fr) *_July 2025 - Present_* \ 
-Tech Lead (IC) #h(1fr) _Gurugram, Haryana, India_
+Tech Lead (Individual Contributor) #h(1fr) _Gurugram, Haryana, India_
 
 - Engineered the OakNorth Personal Savings App from scratch using React Native (Expo) & TypeScript, delivering end-to-end mobile banking features including account management, fund transfers, and payment scheduling.
 - Established the full engineering foundation, Turborepo monorepo, GitHub Actions CI/CD, EAS deployment pipelines, and TDD standards via jest-expo and React Testing Library.
@@ -56,9 +55,14 @@ Senior Engineer #h(1fr) _Gurugram, Haryana, India_
 
 - Built the network topology visualisation service from scratch for TejNMS using React.js, Cytoscape, and Express, supporting BSNL's pan-India 4G/5G MPLS-IP rollout, reducing operational mistakes by 90%.
 - Replaced manual CLI-based workflows with a GUI-driven BGP provisioning feature, eliminating configuration errors and ensuring 100% accuracy in network element config delivery.
-- Built a GUI-based RSVP configuration interface, cutting provisioning time from 5 minutes to 1 minute — an 80% reduction in operator effort
+- Built a GUI-based RSVP configuration interface, cutting provisioning time from 5 minutes to 1 minute — an 80% reduction in operator effort.
 - Established an automated end-to-end testing framework using Selenium and TestNG, and built a real-time performance monitoring utility using HighCharts.js.
-- Streamlined the dev workflow by containerising network element simulators via Docker Compose and leading the CVS → Git codebase migration.
+
+// ── Education ───────────────────────────────────────────
+== #upper("Projects")
+#line(length: 100%)
+
+- *Bablu (Cloud-Native Discord Bot)*: Built and deployed a containerized, event-driven Discord bot using Node.js, AWS ECS, Terraform-based IaC and GitHub Actions CI/CD pipelines; enabled scalable architecture with local Docker Compose parity, currently being used by over 1.5K users. #link("https://github.com/SelfOverflow/discord-bots")[(GitHub monorepo)]
 
 // ── Education ───────────────────────────────────────────
 == #upper("Education")
