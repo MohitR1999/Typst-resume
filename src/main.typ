@@ -23,16 +23,12 @@
 == #upper("Summary")
 #line(length: 100%)
 
-Senior Frontend & Full-Stack Engineer with 4+ years of experience building scalable web and mobile applications using
-TypeScript, React.js, React Native, and Node.js. Proven track record of delivering scalable, production systems serving 100K+ users in
-high-scale and regulated environments, with end-to-end ownership of AWS infrastructure. Skilled in Test-Driven Development
-(TDD), performance optimization, and robust RESTful API design. Leverage AI-assisted development tools (Claude, Codex,
-Cursor, Gemini) to accelerate development cycles, improve code quality, and enhance engineering productivity.
+Senior Frontend & Full-Stack Engineer with 4.8+ years of experience designing and building scalable, high-performance web and mobile applications. Proven expertise in system design, microservices architecture, and cloud-native development. Delivered production systems serving 100K+ users in fintech and telecom domains. Strong background in Test-Driven Development (TDD), CI/CD, performance optimization, and RESTful API design. Experienced in leveraging AI-assisted development tools (Claude, Codex, Cursor, Gemini) to improve engineering productivity and code quality.
 
 // ── Skills ──────────────────────────────────────────────
 == #upper("Skills")
 #line(length: 100%)
-- *Programming Languages:* JavaScript, TypeScript, Python, Java, C++ \
+- *Programming Languages:* JavaScript, TypeScript, Python \
 - *Frontend & Mobile:* React Native, Expo, EAS, React.js, Cytoscape.js, HighCharts.js, Zustand, Redux
 - *Backend & APIs:* Node.js, Express.js, socket.io
 - *Cloud & DevOps:* AWS, Docker, Terraform, GitHub Actions, Turborepo \
@@ -45,7 +41,7 @@ Cursor, Gemini) to accelerate development cycles, improve code quality, and enha
 *OakNorth India* #h(1fr) *_July 2025 - Present_* \ 
 Tech Lead (Individual Contributor) #h(1fr) _Gurugram, Haryana, India_
 
-- Engineered the OakNorth Personal Savings App from scratch using React Native (Expo) & TypeScript, delivering end-to-end mobile banking features including account management, fund transfers, and payment scheduling.
+- Engineered the OakNorth Personal Savings App from scratch using React Native (Expo) & TypeScript, delivering end-to-end mobile banking features including account management, fund transfers, and payment scheduling, catering to over 100K users.
 - Established the full engineering foundation, Turborepo monorepo, GitHub Actions CI/CD, EAS deployment pipelines, and TDD standards via jest-expo and React Testing Library.
 - Integrated Equifax & Experian into onboarding flows to automate KYC verification, reducing operational overhead by 90%; integrated TrueLayer for instant payments and VRP, and Segment and Iterable for analytics and lifecycle communications.
 - Reduced Sprig operational costs by 50% through systematic audit and filtering of non-essential analytics events, and authored AGENTS.md to enable autonomous AI-assisted development within the codebase.
