@@ -22,7 +22,11 @@
 == #upper("Summary")
 #line(length: 100%)
 
-Senior Frontend & Full-Stack Engineer with 5+ years of experience building scalable web and mobile applications using TypeScript, React.js, React Native, and Node.js. Proven track record of delivering production-grade systems at OakNorth, a UK-regulated digital bank serving 100K+ users, with end-to-end ownership of AWS infrastructure. Skilled in Test-Driven Development (TDD), performance optimization, and robust RESTful API design. Leverage AI-assisted development tools (Claude, Codex, Cursor, Gemini) to accelerate development cycles, improve code quality, and enhance engineering productivity.
+Senior Frontend & Full-Stack Engineer with 4+ years of experience building scalable web and mobile applications using
+TypeScript, React.js, React Native, and Node.js. Proven track record of delivering production systems serving 100K+ users in
+high-scale and regulated environments, with end-to-end ownership of AWS infrastructure. Skilled in Test-Driven Development
+(TDD), performance optimization, and robust RESTful API design. Leverage AI-assisted development tools (Claude, Codex,
+Cursor, Gemini) to accelerate development cycles, improve code quality, and enhance engineering productivity.
 
 // ── Skills ──────────────────────────────────────────────
 == #upper("Skills")
@@ -46,23 +50,14 @@ Tech Lead (IC) #h(1fr) _Gurugram, Haryana, India_
 - Integrated Equifax & Experian into onboarding flows to automate KYC verification, reducing operational overhead by 90%; integrated TrueLayer for instant payments and VRP, and Segment and Iterable for analytics and lifecycle communications.
 - Reduced Sprig operational costs by 50% through systematic audit and filtering of non-essential analytics events, and authored AGENTS.md to enable autonomous AI-assisted development within the codebase.
 
-*Tejas Networks Ltd* #h(1fr) *_April 2024 - July 2025_* \ 
+*Tejas Networks Ltd* #h(1fr) *_July 2021 - July 2025_* \ 
 Senior Engineer #h(1fr) _Gurugram, Haryana, India_
 
-- Built the network topology visualisation service from scratch for TejNMS using React.js, Cytoscape, and Express, supporting BSNL's pan-India 4G/5G MPLS-IP rollout — reducing operational mistakes by 90%.
-- Replaced manual CLI-based workflows with a GUI-driven BGP provisioning feature, eliminating configuration errors and ensuring 100% accuracy in network element config delivery
+- Built the network topology visualisation service from scratch for TejNMS using React.js, Cytoscape, and Express, supporting BSNL's pan-India 4G/5G MPLS-IP rollout, reducing operational mistakes by 90%.
+- Replaced manual CLI-based workflows with a GUI-driven BGP provisioning feature, eliminating configuration errors and ensuring 100% accuracy in network element config delivery.
 - Built a GUI-based RSVP configuration interface, cutting provisioning time from 5 minutes to 1 minute — an 80% reduction in operator effort
-
-*Tejas Networks Ltd* #h(1fr) *_July 2021 - April 2024_* \ 
-R&D Engineer #h(1fr) _Gurugram, Haryana, India_
-
 - Established an automated end-to-end testing framework using Selenium and TestNG, and built a real-time performance monitoring utility using HighCharts.js.
 - Streamlined the dev workflow by containerising network element simulators via Docker Compose and leading the CVS → Git codebase migration.
-
-// == #upper("Projects")
-// #line(length: 100%)
-
-// - *ArthSaathi (In Progress):* Building a full-stack personal finance app end-to-end — React Native + TypeScript frontend with a Express.js + MySQL backend, state managed via Zustand, cloud-native architecture, and a fully containerised local dev environment in a #link("https://github.com/MohitR1999/arthsaathi")[GitHub Monorepo]
 
 // ── Education ───────────────────────────────────────────
 == #upper("Education")
