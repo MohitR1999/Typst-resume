@@ -5,15 +5,16 @@
   font: "EB Garamond"
 )
 #show link: set text(fill: blue)
+#set list(marker: [-])
 
 #let phone = sys.inputs.at("PHONE", default: "+91-XXXXXXXXXX")
 
 // ── Header ──────────────────────────────────────────────
-#align(left)[
+#align(center)[
   = Mohit Ranjan
   #link("mailto:mohit.ranjan.910@gmail.com")[mohit.ranjan.910\@gmail.com] |
-  #link("https://www.linkedin.com/in/mohit-ranjan-759188169/")[LinkedIn] |
-  #link("https://github.com/MohitR1999")[GitHub] |
+  #link("https://www.linkedin.com/in/mohit-ranjan-759188169/")[https://www.linkedin.com/in/mohit-ranjan-759188169] |
+  #link("https://github.com/MohitR1999")[https://github.com/MohitR1999] |
   #phone | Delhi, India
 ]
 
