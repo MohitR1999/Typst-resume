@@ -8,6 +8,5 @@ This is a simple template with some of my content for easy generation of a resum
 ```
 export PHONE="YOUR_PHONE_NUMBER_HERE"
 ```
-- Now run `source ./.env.sh`
-- Finally, edit the `src/main.typ`, put all the contents in your resume, and run `compile.sh`
+- Now edit the `src/main.typ`, put all the contents in your resume, and run `compile.sh`
 - The resume will be generated in the `out/` directory
